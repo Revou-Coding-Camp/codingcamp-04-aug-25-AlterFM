@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Todo List</title>
+    <link rel="stylesheet" href="./CSS/style.css" />
+</head>
+<body>
+
+<div class="container">
+    <h2>Todo List</h2>
+    
+    <div class="top-bar">
+        <div class="form">
+            <label for="taskInput" class="input-label">Todo:</label>
+            <input type="text" id="taskInput" placeholder="Add a todo..." />
+
+            <label for="dateInput" class="input-label">Date:</label>
+            <input type="date" id="dateInput" />
+
+            <button class="btn-add" id="btnSubmit" onclick="addOrUpdateTask()">+</button>
+        </div>
+    </div>
+
+    <div class="filter-row">
+        <label for="filterStatus" class="filter-label">Filter :</label>
+        <select id="filterStatus" class="btn-filter" onchange="renderTasks()">
+            <option value="all">All</option>
+            <option value="pending">Pending</option>
+            <option value="completed">Completed</option>
+        </select>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Task</th>
+                <th>Due Date</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="taskTable">
+            <tr><td colspan="4">No task found</td></tr>
+        </tbody>
+    </table>
+</div>
+
+<script src="./JS/script.js"></script>
+</body>
+</html>
